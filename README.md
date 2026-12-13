@@ -5,6 +5,6 @@
 Lise öğrencisiyim ve vaktimin çoğunu kod yazarak, yeni teknolojiler keşfederek geçiriyorum. Şu an odak noktam masaüstü uygulamaları ve yapay zeka sistemleri.
 
 ### 📭 Bana Ulaşın
-*   **GitHub:** [hegzabyte](https://github.com/hegzabyte)
+*   **Discord:** hegzabyte
 *   **Linkedln:** [yusufbugradurgun](https://tr.linkedin.com/in/yusufbugradurgun)
 *   **Instagram:** [yusufdurgun](https://www.instagram.com/yusufdurguun)
