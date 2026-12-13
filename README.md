@@ -7,4 +7,4 @@ Lise öğrencisiyim ve vaktimin çoğunu kod yazarak, yeni teknolojiler keşfede
 ### 📭 Bana Ulaşın
 *   **GitHub:** [hegzabyte](https://github.com/hegzabyte)
 *   **Linkedln:** [yusufbugradurgun](https://tr.linkedin.com/in/yusufbugradurgun)
-*   **Instagram:** [yusufdurgun](https://www.instagram.com/yusufdurguunn)
+*   **Instagram:** [yusufdurgun](https://www.instagram.com/yusufdurguun)
